@@ -1,0 +1,6 @@
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.custom-navbar { background-color: #111; }
+.navbar-brand { color: mediumspringgreen !important; font-weight: bold; }
+footer { background: #111; color: #fff; text-align: center; padding: 20px; }
+.footer-links a { color: mediumspringgreen; margin: 0 10px; text-decoration: none; }
